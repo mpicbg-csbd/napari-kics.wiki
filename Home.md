@@ -12,7 +12,8 @@ KICS is a plugin for [napari] to estimate chromosome sizes from karyotype images
 
 ### Getting started
 
-- Get a first impresion in our [demonstration video](https://user-images.githubusercontent.com/17703905/139654249-685703b5-2196-4a73-a036-d40d578ebcdf.mp4).
+https://user-images.githubusercontent.com/17703905/139654249-685703b5-2196-4a73-a036-d40d578ebcdf.mp4
+
 - Work through our [10-minutes tutorial](./Tutorial).
 - Find solutions in our [FAQ](./FAQ)
 - Read about the inner workings in our paper (to be published).
