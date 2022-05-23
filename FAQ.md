@@ -1,6 +1,12 @@
 Frequently Asked Questions
 ==========================
 
+## Removing labels with <kbd>⌫ Delete</kbd> does not work.
+
+The key is *bound* to the `labels` layer. Likely, the currently selected layer is `annotations` instead.
+
+Fix the problem by deleting `annotations` layer and make sure the `labels` layer is selected. 
+
 ## How to remove small, noise-induced labels efficiently?
 
 1. Sort the table by `area`.
